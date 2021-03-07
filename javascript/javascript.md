@@ -1,2 +1,2 @@
 
-# JavaScript
+> [Home](home) / JavaScript
