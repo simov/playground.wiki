@@ -1,2 +1,2 @@
 
-> [Home](Home) / [JavaScript](JavaScript) / RegExp
+> [Home](home) / [JavaScript](javascript) / RegExp

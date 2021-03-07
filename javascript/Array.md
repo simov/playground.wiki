@@ -1,2 +1,2 @@
 
-> [Home](Home) / [JavaScript](JavaScript) / Array
+> [Home](home) / [JavaScript](javascript) / Array
