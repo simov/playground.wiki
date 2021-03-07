@@ -1,4 +1,4 @@
 
 __Playground__
-- [Home](home)
-- [JavaScript](javascript)
+- [Home](Playground-Wiki)
+- [JavaScript](JavaScript)
