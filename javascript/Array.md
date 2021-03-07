@@ -1,2 +1,2 @@
 
-> [Home](Playground-Wiki) / [JavaScript](JavaScript) / Array
+> [Home](Home) / [JavaScript](JavaScript) / Array
